@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-11-21T16:45:59.582Z",
+  "generated_at": "2026-11-23T21:16:42.993Z",
   "events": [
     {
       "id": 3502,
@@ -198,6 +198,19 @@
       "ctftime_url": "https://ctftime.org/event/3475/"
     },
     {
+      "id": 3490,
+      "title": "Cyber Ninja CTF 2026 - BLACKOUT",
+      "start": "2026-12-19T09:00:00.000Z",
+      "finish": "2026-12-20T09:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Outro",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://www.cyber-ninja-ctf.fr/",
+      "ctftime_url": "https://ctftime.org/event/3490/"
+    },
+    {
       "id": 3472,
       "title": "BackdoorCTF 2026",
       "start": "2026-12-19T12:00:00.000Z",
@@ -235,6 +248,19 @@
       "weight": 99.38,
       "url": "https://asisctf.com/",
       "ctftime_url": "https://ctftime.org/event/3062/"
+    },
+    {
+      "id": 3516,
+      "title": "pothloe CTF 2026",
+      "start": "2026-12-27T20:00:00.000Z",
+      "finish": "2026-12-29T20:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://pothloe.cc/",
+      "ctftime_url": "https://ctftime.org/event/3516/"
     },
     {
       "id": 3511,
