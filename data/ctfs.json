@@ -1,46 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-11-23T21:16:42.993Z",
+  "generated_at": "2026-11-27T18:55:22.516Z",
   "events": [
-    {
-      "id": 3502,
-      "title": "RedReaper CTF",
-      "start": "2026-11-27T11:00:00.000Z",
-      "finish": "2026-11-27T19:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://qualification.redx.site/",
-      "ctftime_url": "https://ctftime.org/event/3502/"
-    },
-    {
-      "id": 3512,
-      "title": "N0v4CTF 2026",
-      "start": "2026-11-27T17:00:00.000Z",
-      "finish": "2026-11-28T17:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://n0v4ctf.devs.surf/",
-      "ctftime_url": "https://ctftime.org/event/3512/"
-    },
-    {
-      "id": 3474,
-      "title": "LakeCTF Quals 26-27",
-      "start": "2026-11-27T18:00:00.000Z",
-      "finish": "2026-11-28T18:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 45.76,
-      "url": "https://lakectf.epfl.ch/",
-      "ctftime_url": "https://ctftime.org/event/3474/"
-    },
     {
       "id": 3485,
       "title": "L3m0n CTF 2026 (Quals)",
