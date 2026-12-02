@@ -1,20 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-11-28T17:30:05.482Z",
+  "generated_at": "2026-12-02T06:51:57.240Z",
   "events": [
-    {
-      "id": 3386,
-      "title": "BlackHat MEA CTF Final 2026",
-      "start": "2026-12-01T15:14:59.000Z",
-      "finish": "2026-12-03T15:14:59.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Prequalified",
-      "onsite": true,
-      "location": "Riyadh, Saudi Arabia",
-      "weight": 0,
-      "url": "https://blackhatmea.com/capture-the-flag",
-      "ctftime_url": "https://ctftime.org/event/3386/"
-    },
     {
       "id": 3509,
       "title": "2026 Qiangwang Challenge on Cyber Mimic Defense Finals",
@@ -68,6 +55,19 @@
       "ctftime_url": "https://ctftime.org/event/3480/"
     },
     {
+      "id": 3519,
+      "title": "Human vs Machine 01",
+      "start": "2026-12-05T18:00:00.000Z",
+      "finish": "2026-12-07T06:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://ctf.openpandora.tech/",
+      "ctftime_url": "https://ctftime.org/event/3519/"
+    },
+    {
       "id": 3367,
       "title": "niteCTF 2026",
       "start": "2026-12-11T12:00:00.000Z",
@@ -118,6 +118,19 @@
       "weight": 22.9,
       "url": "https://shellmates.club/",
       "ctftime_url": "https://ctftime.org/event/3475/"
+    },
+    {
+      "id": 3520,
+      "title": "Securinets CTF Finals 2026",
+      "start": "2026-12-19T08:00:00.000Z",
+      "finish": "2026-12-20T19:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Prequalified",
+      "onsite": true,
+      "location": "INSAT University, Tunis, Tunisia",
+      "weight": 0,
+      "url": "https://ctf.securinets.tn/",
+      "ctftime_url": "https://ctftime.org/event/3520/"
     },
     {
       "id": 3490,
