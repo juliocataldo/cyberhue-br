@@ -1,20 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-03T11:28:58.547Z",
+  "generated_at": "2026-12-04T17:55:07.364Z",
   "events": [
-    {
-      "id": 3518,
-      "title": "TUCTF 2026",
-      "start": "2026-12-04T10:00:00.000Z",
-      "finish": "2026-12-06T18:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://tuctf.com/",
-      "ctftime_url": "https://ctftime.org/event/3518/"
-    },
     {
       "id": 3450,
       "title": "x3CTF 2026",
@@ -107,6 +94,19 @@
       "ctftime_url": "https://ctftime.org/event/3475/"
     },
     {
+      "id": 3523,
+      "title": "Root the Night: OffSec Dubai Chapter CTF 2026",
+      "start": "2026-12-18T14:00:00.000Z",
+      "finish": "2026-12-18T16:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": true,
+      "location": "UAE, Dubai",
+      "weight": 0,
+      "url": "https://oxidized-root-d90.notion.site/e11e47fd717b823582f58162db6a0878?pvs=105",
+      "ctftime_url": "https://ctftime.org/event/3523/"
+    },
+    {
       "id": 3520,
       "title": "Securinets CTF Finals 2026",
       "start": "2026-12-19T08:00:00.000Z",
@@ -186,7 +186,7 @@
     },
     {
       "id": 3511,
-      "title": "THE FINAL EXPLOIT CTF 2026—QUALIFIERS",
+      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS",
       "start": "2026-12-29T12:00:00.000Z",
       "finish": "2026-12-31T12:00:00.000Z",
       "format": "Jeopardy",
@@ -222,6 +222,19 @@
       "weight": 50,
       "url": "https://ctf.uoftctf.org/",
       "ctftime_url": "https://ctftime.org/event/3508/"
+    },
+    {
+      "id": 3530,
+      "title": "Rawstrix CTF 2027",
+      "start": "2027-01-26T04:30:00.000Z",
+      "finish": "2027-01-27T04:30:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://rawstrix.com/ctf/",
+      "ctftime_url": "https://ctftime.org/event/3530/"
     }
   ]
 }
