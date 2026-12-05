@@ -1,33 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-04T17:55:07.364Z",
+  "generated_at": "2026-12-05T17:56:03.412Z",
   "events": [
-    {
-      "id": 3450,
-      "title": "x3CTF 2026",
-      "start": "2026-12-04T18:00:00.000Z",
-      "finish": "2026-12-06T18:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://x3c.tf/",
-      "ctftime_url": "https://ctftime.org/event/3450/"
-    },
-    {
-      "id": 3480,
-      "title": "bi0sCTF 2026",
-      "start": "2026-12-05T05:00:00.000Z",
-      "finish": "2026-12-06T17:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 79.51,
-      "url": "https://ctf.bi0s.in/",
-      "ctftime_url": "https://ctftime.org/event/3480/"
-    },
     {
       "id": 3519,
       "title": "Human vs Machine 01",
