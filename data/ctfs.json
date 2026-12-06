@@ -1,20 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-05T17:56:03.412Z",
+  "generated_at": "2026-12-06T17:51:02.606Z",
   "events": [
-    {
-      "id": 3519,
-      "title": "Human vs Machine 01",
-      "start": "2026-12-05T18:00:00.000Z",
-      "finish": "2026-12-07T06:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://ctf.openpandora.tech/",
-      "ctftime_url": "https://ctftime.org/event/3519/"
-    },
     {
       "id": 3367,
       "title": "niteCTF 2026",
