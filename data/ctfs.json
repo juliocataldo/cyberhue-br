@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-06T17:51:02.606Z",
+  "generated_at": "2026-12-07T22:49:35.623Z",
   "events": [
     {
       "id": 3367,
@@ -29,6 +29,19 @@
       "ctftime_url": "https://ctftime.org/event/3498/"
     },
     {
+      "id": 3532,
+      "title": "L3m0n CTF 2026 (Finals)",
+      "start": "2026-12-12T04:30:00.000Z",
+      "finish": "2026-12-13T04:30:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": true,
+      "location": "Amrita Vishwa Vidhyapeetham, Ettimadai Campus, Coimbatore",
+      "weight": 0,
+      "url": "https://l3m0nctf.xyz/",
+      "ctftime_url": "https://ctftime.org/event/3532/"
+    },
+    {
       "id": 3505,
       "title": "OTERIA Cyber Cup #4",
       "start": "2026-12-12T09:00:00.000Z",
@@ -40,6 +53,19 @@
       "weight": 0,
       "url": "https://www.oteria-cyber-cup.fr/",
       "ctftime_url": "https://ctftime.org/event/3505/"
+    },
+    {
+      "id": 3524,
+      "title": "SecurITy Challenge - VianuCTF 2026 Qualifiers",
+      "start": "2026-12-12T10:00:00.000Z",
+      "finish": "2026-12-13T10:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Outro",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://vianuhack.club/",
+      "ctftime_url": "https://ctftime.org/event/3524/"
     },
     {
       "id": 3475,
@@ -183,6 +209,19 @@
       "weight": 50,
       "url": "https://ctf.uoftctf.org/",
       "ctftime_url": "https://ctftime.org/event/3508/"
+    },
+    {
+      "id": 3525,
+      "title": "SecurITy Challenge - VianuCTF 2026 Finals",
+      "start": "2027-01-23T09:00:00.000Z",
+      "finish": "2027-01-23T09:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Outro",
+      "onsite": true,
+      "location": "Bucharest, Romania",
+      "weight": 0,
+      "url": "https://vianuhack.club/",
+      "ctftime_url": "https://ctftime.org/event/3525/"
     },
     {
       "id": 3530,
