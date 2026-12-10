@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-07T22:49:35.623Z",
+  "generated_at": "2026-12-10T00:02:32.815Z",
   "events": [
     {
       "id": 3367,
@@ -235,6 +235,19 @@
       "weight": 0,
       "url": "https://rawstrix.com/ctf/",
       "ctftime_url": "https://ctftime.org/event/3530/"
+    },
+    {
+      "id": 3533,
+      "title": "BITSCTF 2027",
+      "start": "2027-02-05T06:30:00.000Z",
+      "finish": "2027-02-07T06:30:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 28.32,
+      "url": "https://ctf.bitskrieg.in/",
+      "ctftime_url": "https://ctftime.org/event/3533/"
     }
   ]
 }
