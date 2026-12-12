@@ -1,33 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-10T00:02:32.815Z",
+  "generated_at": "2026-12-12T02:26:05.233Z",
   "events": [
-    {
-      "id": 3367,
-      "title": "niteCTF 2026",
-      "start": "2026-12-11T12:00:00.000Z",
-      "finish": "2026-12-13T12:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 59,
-      "url": "https://nitectf.cryptonitemit.in/",
-      "ctftime_url": "https://ctftime.org/event/3367/"
-    },
-    {
-      "id": 3498,
-      "title": "Leo's 20th Birthday Bash",
-      "start": "2026-12-12T01:00:00.000Z",
-      "finish": "2026-12-13T01:00:00.000Z",
-      "format": "Hack quest",
-      "restrictions": "Outro",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://dmoj.ca/contest/leo20",
-      "ctftime_url": "https://ctftime.org/event/3498/"
-    },
     {
       "id": 3532,
       "title": "L3m0n CTF 2026 (Finals)",
