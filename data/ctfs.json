@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-13T01:08:00.388Z",
+  "generated_at": "2026-12-15T06:34:46.134Z",
   "events": [
     {
       "id": 3475,
@@ -12,7 +12,7 @@
       "onsite": false,
       "location": "",
       "weight": 22.9,
-      "url": "https://shellmates.club/",
+      "url": "https://bsides-algiers-2k26.shellmates.club/",
       "ctftime_url": "https://ctftime.org/event/3475/"
     },
     {
@@ -66,6 +66,19 @@
       "weight": 77.38,
       "url": "https://backdoor.infoseciitr.in/",
       "ctftime_url": "https://ctftime.org/event/3472/"
+    },
+    {
+      "id": 3537,
+      "title": "Synchrony Infosec University Hackathon 2026",
+      "start": "2026-12-20T00:00:00.000Z",
+      "finish": "2027-01-03T00:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Outro",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://syfinfosechackathon.org/",
+      "ctftime_url": "https://ctftime.org/event/3537/"
     },
     {
       "id": 3429,
@@ -133,6 +146,19 @@
       "ctftime_url": "https://ctftime.org/event/3492/"
     },
     {
+      "id": 3542,
+      "title": "BearcatCTF 2027",
+      "start": "2027-01-06T17:00:00.000Z",
+      "finish": "2027-01-07T17:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://bearcatctf.io/",
+      "ctftime_url": "https://ctftime.org/event/3542/"
+    },
+    {
       "id": 3508,
       "title": "UofTCTF 2027",
       "start": "2027-01-09T00:00:00.000Z",
@@ -144,6 +170,19 @@
       "weight": 50,
       "url": "https://ctf.uoftctf.org/",
       "ctftime_url": "https://ctftime.org/event/3508/"
+    },
+    {
+      "id": 3514,
+      "title": "JordanSec CTF 2027",
+      "start": "2027-01-15T12:00:00.000Z",
+      "finish": "2027-01-16T12:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://ctf.jordansec.org/",
+      "ctftime_url": "https://ctftime.org/event/3514/"
     },
     {
       "id": 3525,
