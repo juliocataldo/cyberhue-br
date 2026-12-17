@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-16T19:26:29.307Z",
+  "generated_at": "2026-12-17T15:46:57.307Z",
   "events": [
     {
       "id": 3475,
@@ -12,7 +12,7 @@
       "onsite": false,
       "location": "",
       "weight": 22.9,
-      "url": "https://bsides-algiers-2k26.shellmates.club/",
+      "url": "https://bsides.shellmates.club/",
       "ctftime_url": "https://ctftime.org/event/3475/"
     },
     {
