@@ -1,46 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-18T15:44:04.417Z",
+  "generated_at": "2026-12-19T14:57:56.476Z",
   "events": [
-    {
-      "id": 3520,
-      "title": "Securinets CTF Finals 2026",
-      "start": "2026-12-19T08:00:00.000Z",
-      "finish": "2026-12-20T19:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Prequalified",
-      "onsite": true,
-      "location": "INSAT University, Tunis, Tunisia",
-      "weight": 0,
-      "url": "https://ctf.securinets.tn/",
-      "ctftime_url": "https://ctftime.org/event/3520/"
-    },
-    {
-      "id": 3490,
-      "title": "Cyber Ninja CTF 2026 - BLACKOUT",
-      "start": "2026-12-19T09:00:00.000Z",
-      "finish": "2026-12-20T09:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Outro",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://www.cyber-ninja-ctf.fr/",
-      "ctftime_url": "https://ctftime.org/event/3490/"
-    },
-    {
-      "id": 3472,
-      "title": "BackdoorCTF 2026",
-      "start": "2026-12-19T12:00:00.000Z",
-      "finish": "2026-12-20T12:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 77.38,
-      "url": "https://backdoor.infoseciitr.in/",
-      "ctftime_url": "https://ctftime.org/event/3472/"
-    },
     {
       "id": 3543,
       "title": "Sherlock'd CTF 2026 Qualifiers",
@@ -51,8 +12,21 @@
       "onsite": false,
       "location": "",
       "weight": 0,
-      "url": "https://sherlockdgdg.vercel.app/",
+      "url": "https://sherlockd.gdgrvce.club/",
       "ctftime_url": "https://ctftime.org/event/3543/"
+    },
+    {
+      "id": 3540,
+      "title": "Operacion Carbon 2026",
+      "start": "2026-12-25T08:00:00.000Z",
+      "finish": "2026-12-27T22:59:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Outro",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://operacioncarbon.elhackeretico.com/",
+      "ctftime_url": "https://ctftime.org/event/3540/"
     },
     {
       "id": 3429,
