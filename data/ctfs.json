@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-20T15:13:42.416Z",
+  "generated_at": "2026-12-21T18:54:07.856Z",
   "events": [
     {
       "id": 3540,
@@ -38,21 +38,8 @@
       "onsite": false,
       "location": "",
       "weight": 0,
-      "url": "https://bypassctf.isdf.tech/",
+      "url": "https://unstop.com/o/Yj1aRyi",
       "ctftime_url": "https://ctftime.org/event/3548/"
-    },
-    {
-      "id": 3062,
-      "title": "ASIS CTF Finals 2026",
-      "start": "2026-12-27T14:00:00.000Z",
-      "finish": "2026-12-28T14:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 99.38,
-      "url": "https://asisctf.com/",
-      "ctftime_url": "https://ctftime.org/event/3062/"
     },
     {
       "id": 3516,
