@@ -1,6 +1,6 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-21T18:54:07.856Z",
+  "generated_at": "2026-12-23T16:34:38.088Z",
   "events": [
     {
       "id": 3540,
@@ -235,6 +235,32 @@
       "weight": 28.32,
       "url": "https://ctf.bitskrieg.in/",
       "ctftime_url": "https://ctftime.org/event/3533/"
+    },
+    {
+      "id": 3560,
+      "title": "B3alth Cyber Warfare 2027",
+      "start": "2027-02-05T19:00:00.000Z",
+      "finish": "2027-02-06T07:00:00.000Z",
+      "format": "Attack-Defense",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 0,
+      "url": "https://warfare.b3alth.space/",
+      "ctftime_url": "https://ctftime.org/event/3560/"
+    },
+    {
+      "id": 3550,
+      "title": "GCC CTF 2027",
+      "start": "2027-02-20T20:00:00.000Z",
+      "finish": "2027-02-21T06:00:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": true,
+      "location": "ENSIBS, Vannes",
+      "weight": 0,
+      "url": "https://ctf.gcc-ensibs.fr/",
+      "ctftime_url": "https://ctftime.org/event/3550/"
     }
   ]
 }
