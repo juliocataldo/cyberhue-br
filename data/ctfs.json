@@ -1,33 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-26T15:40:12.462Z",
+  "generated_at": "2026-12-28T19:58:57.690Z",
   "events": [
-    {
-      "id": 3516,
-      "title": "pothloe CTF 2026",
-      "start": "2026-12-27T20:00:00.000Z",
-      "finish": "2026-12-29T20:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://pothloe.cc/",
-      "ctftime_url": "https://ctftime.org/event/3516/"
-    },
-    {
-      "id": 3547,
-      "title": "AutoReply CTF 2026",
-      "start": "2026-12-28T09:00:00.000Z",
-      "finish": "2026-12-29T09:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Outro",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://autoreplypro.xyz/",
-      "ctftime_url": "https://ctftime.org/event/3547/"
-    },
     {
       "id": 3511,
       "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
