@@ -1,20 +1,7 @@
 {
   "source": "https://ctftime.org",
-  "generated_at": "2026-12-28T19:58:57.690Z",
+  "generated_at": "2026-12-29T17:12:37.205Z",
   "events": [
-    {
-      "id": 3511,
-      "title": "THE FINAL EXPLOIT CTF 2026- QUALIFIERS $5M in prizes",
-      "start": "2026-12-29T12:00:00.000Z",
-      "finish": "2026-12-31T12:00:00.000Z",
-      "format": "Jeopardy",
-      "restrictions": "Open",
-      "onsite": false,
-      "location": "",
-      "weight": 0,
-      "url": "https://voidteamjo.com/",
-      "ctftime_url": "https://ctftime.org/event/3511/"
-    },
     {
       "id": 3564,
       "title": "RedRoom",
@@ -248,6 +235,19 @@
       "weight": 0,
       "url": "https://ctf.gcc-ensibs.fr/",
       "ctftime_url": "https://ctftime.org/event/3550/"
+    },
+    {
+      "id": 3528,
+      "title": "NullOrigin CTF Qualifier 2027: Space Edition",
+      "start": "2027-02-27T04:30:00.000Z",
+      "finish": "2027-02-27T16:30:00.000Z",
+      "format": "Jeopardy",
+      "restrictions": "Open",
+      "onsite": false,
+      "location": "",
+      "weight": 25,
+      "url": "https://cyberhx.com/events/beyond-the-earth",
+      "ctftime_url": "https://ctftime.org/event/3528/"
     }
   ]
 }
